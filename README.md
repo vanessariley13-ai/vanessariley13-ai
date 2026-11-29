@@ -13,7 +13,7 @@
 I am a second-year Information Technology student in my bachelor's degree. I enjoy creating visually appealing websites.
 
 🔭 &nbsp;I'm currently working on **making my own website**  
-🌱 &nbsp;I'm currently learning **(still learning) Java, Python, CSS, HTML, JavaScript**  
+🌱 &nbsp;I'm currently learning **Java, Python, CSS, HTML, JavaScript**  
 ⚡ &nbsp;Fun fact: **Im a nurse**
 
 ### 🛠️ Tech Stack
